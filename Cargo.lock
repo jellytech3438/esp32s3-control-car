@@ -825,6 +825,7 @@ dependencies = [
  "esp-println",
  "esp-radio",
  "esp-rtos",
+ "heapless 0.8.0",
  "log",
  "smoltcp 0.14.0",
  "static_cell",
